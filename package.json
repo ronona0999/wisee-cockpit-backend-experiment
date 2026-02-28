@@ -1,0 +1,11 @@
+{
+  "name": "ig-serverless-scraper",
+  "version": "1.0.0",
+  "main": "api/scrape.js",
+  "dependencies": {
+    "puppeteer-core": "^23.0.0"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
